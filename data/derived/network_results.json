@@ -1,0 +1,674 @@
+{
+ "keyword_partition": {
+  "modularity": 0.409,
+  "starts": 100,
+  "blocks": 10,
+  "nmi_median": 0.857,
+  "nmi_min": 0.719,
+  "ari_median": 0.834,
+  "ari_min": 0.604,
+  "n_clusters_range": [
+   7,
+   8
+  ],
+  "identical_blocks": 1
+ },
+ "keyword_map": {
+  "n_nodes": 185,
+  "n_links": 3362,
+  "min_occ": 15,
+  "n_clusters": 7,
+  "clusters": {
+   "1": [
+    "urinary incontinence",
+    "botulinum toxin",
+    "urodynamics",
+    "sacral neuromodulation",
+    "tibial nerve stimulation",
+    "pediatrics",
+    "neuromodulation",
+    "neurogenic bladder"
+   ],
+   "2": [
+    "antimuscarinics",
+    "mirabegron",
+    "solifenacin",
+    "older adults",
+    "tolterodine",
+    "beta-3 adrenoceptor agonists",
+    "oxybutynin",
+    "fesoterodine"
+   ],
+   "3": [
+    "interstitial cystitis/bladder pain syndrome",
+    "rat",
+    "nerve growth factor",
+    "urothelium",
+    "urinary tract infection",
+    "cystometry",
+    "urinary microbiome",
+    "spinal cord injury"
+   ],
+   "4": [
+    "quality of life",
+    "stress urinary incontinence",
+    "pelvic organ prolapse",
+    "questionnaire",
+    "mixed urinary incontinence",
+    "pelvic floor dysfunction",
+    "patient-reported outcomes",
+    "depression"
+   ],
+   "5": [
+    "lower urinary tract symptoms",
+    "detrusor overactivity",
+    "benign prostatic hyperplasia",
+    "bladder outlet obstruction",
+    "bladder dysfunction",
+    "obesity",
+    "diabetes mellitus",
+    "aging"
+   ],
+   "6": [
+    "nocturia",
+    "nhanes",
+    "epidemiology",
+    "nocturnal enuresis",
+    "cross-sectional study",
+    "nocturnal polyuria",
+    "ultrasound",
+    "desmopressin"
+   ],
+   "7": [
+    "urinary frequency",
+    "menopause",
+    "sexual dysfunction",
+    "sexual function",
+    "estrogen",
+    "genitourinary syndrome of menopause",
+    "vulvovaginal atrophy"
+   ]
+  },
+  "cluster_sizes": {
+   "1": 44,
+   "2": 35,
+   "3": 31,
+   "4": 30,
+   "5": 27,
+   "6": 11,
+   "7": 7
+  },
+  "newest": [
+   {
+    "keyword": "nhanes",
+    "occurrences": 100,
+    "avg_pub_year": 2024.4
+   },
+   {
+    "keyword": "cross-sectional study",
+    "occurrences": 30,
+    "avg_pub_year": 2024.2
+   },
+   {
+    "keyword": "covid-19",
+    "occurrences": 17,
+    "avg_pub_year": 2022.4
+   },
+   {
+    "keyword": "vibegron",
+    "occurrences": 48,
+    "avg_pub_year": 2022.1
+   },
+   {
+    "keyword": "frailty",
+    "occurrences": 21,
+    "avg_pub_year": 2021.8
+   },
+   {
+    "keyword": "network meta-analysis",
+    "occurrences": 17,
+    "avg_pub_year": 2021.7
+   },
+   {
+    "keyword": "genitourinary syndrome of menopause",
+    "occurrences": 16,
+    "avg_pub_year": 2021.4
+   },
+   {
+    "keyword": "dementia",
+    "occurrences": 40,
+    "avg_pub_year": 2021.3
+   },
+   {
+    "keyword": "cognitive impairment",
+    "occurrences": 16,
+    "avg_pub_year": 2020.8
+   },
+   {
+    "keyword": "vitamin d",
+    "occurrences": 16,
+    "avg_pub_year": 2020.8
+   },
+   {
+    "keyword": "urinary microbiome",
+    "occurrences": 62,
+    "avg_pub_year": 2020.4
+   },
+   {
+    "keyword": "vulvovaginal atrophy",
+    "occurrences": 16,
+    "avg_pub_year": 2020.4
+   }
+  ]
+ },
+ "country_network": {
+  "n_countries": 34,
+  "n_links": 426,
+  "min_docs": 30,
+  "n_clusters": 4,
+  "top_pairs": [
+   "UK–USA (321)",
+   "Netherlands–UK (175)",
+   "Canada–USA (166)",
+   "Netherlands–USA (129)",
+   "Germany–UK (113)",
+   "Japan–USA (113)",
+   "Germany–USA (104)",
+   "Canada–UK (100)"
+  ],
+  "link_strength_top": [
+   [
+    "USA",
+    1634
+   ],
+   [
+    "UK",
+    1448
+   ],
+   [
+    "Netherlands",
+    856
+   ],
+   [
+    "Germany",
+    699
+   ],
+   [
+    "Canada",
+    587
+   ],
+   [
+    "Italy",
+    501
+   ],
+   [
+    "France",
+    458
+   ],
+   [
+    "Spain",
+    396
+   ]
+  ]
+ },
+ "keyword_bursts_top20": [
+  {
+   "keyword": "nhanes",
+   "n": 100,
+   "begin": 2024,
+   "end": 2025,
+   "strength": 48.8
+  },
+  {
+   "keyword": "tolterodine",
+   "n": 145,
+   "begin": 2004,
+   "end": 2010,
+   "strength": 32.5
+  },
+  {
+   "keyword": "darifenacin",
+   "n": 45,
+   "begin": 2004,
+   "end": 2008,
+   "strength": 19.64
+  },
+  {
+   "keyword": "detrusor overactivity",
+   "n": 357,
+   "begin": 2005,
+   "end": 2009,
+   "strength": 18.23
+  },
+  {
+   "keyword": "antimuscarinics",
+   "n": 683,
+   "begin": 2004,
+   "end": 2008,
+   "strength": 16.85
+  },
+  {
+   "keyword": "oxybutynin",
+   "n": 94,
+   "begin": 2004,
+   "end": 2011,
+   "strength": 15.75
+  },
+  {
+   "keyword": "fesoterodine",
+   "n": 78,
+   "begin": 2008,
+   "end": 2014,
+   "strength": 15.18
+  },
+  {
+   "keyword": "cross-sectional study",
+   "n": 30,
+   "begin": 2024,
+   "end": 2025,
+   "strength": 13.45
+  },
+  {
+   "keyword": "mirabegron",
+   "n": 311,
+   "begin": 2018,
+   "end": 2019,
+   "strength": 12.03
+  },
+  {
+   "keyword": "urination disorders",
+   "n": 53,
+   "begin": 2005,
+   "end": 2011,
+   "strength": 10.74
+  },
+  {
+   "keyword": "vibegron",
+   "n": 48,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 10.74
+  },
+  {
+   "keyword": "lower urinary tract symptoms",
+   "n": 651,
+   "begin": 2020,
+   "end": 2021,
+   "strength": 9.8
+  },
+  {
+   "keyword": "solifenacin",
+   "n": 190,
+   "begin": 2004,
+   "end": 2009,
+   "strength": 9.05
+  },
+  {
+   "keyword": "electrical stimulation",
+   "n": 106,
+   "begin": 2009,
+   "end": 2013,
+   "strength": 9.05
+  },
+  {
+   "keyword": "dementia",
+   "n": 40,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 8.82
+  },
+  {
+   "keyword": "tibial nerve stimulation",
+   "n": 190,
+   "begin": 2021,
+   "end": 2022,
+   "strength": 8.45
+  },
+  {
+   "keyword": "pelvic floor dysfunction",
+   "n": 88,
+   "begin": 2021,
+   "end": 2025,
+   "strength": 8.34
+  },
+  {
+   "keyword": "urinary microbiome",
+   "n": 62,
+   "begin": 2020,
+   "end": 2024,
+   "strength": 7.88
+  },
+  {
+   "keyword": "pharmacokinetics",
+   "n": 40,
+   "begin": 2004,
+   "end": 2013,
+   "strength": 7.11
+  },
+  {
+   "keyword": "covid-19",
+   "n": 17,
+   "begin": 2021,
+   "end": 2024,
+   "strength": 6.95
+  }
+ ],
+ "keyword_bursts_active_2025": [
+  {
+   "keyword": "nhanes",
+   "n": 100,
+   "begin": 2024,
+   "end": 2025,
+   "strength": 48.8
+  },
+  {
+   "keyword": "cross-sectional study",
+   "n": 30,
+   "begin": 2024,
+   "end": 2025,
+   "strength": 13.45
+  },
+  {
+   "keyword": "vibegron",
+   "n": 48,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 10.74
+  },
+  {
+   "keyword": "dementia",
+   "n": 40,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 8.82
+  },
+  {
+   "keyword": "pelvic floor dysfunction",
+   "n": 88,
+   "begin": 2021,
+   "end": 2025,
+   "strength": 8.34
+  },
+  {
+   "keyword": "machine learning",
+   "n": 13,
+   "begin": 2022,
+   "end": 2025,
+   "strength": 4.3
+  },
+  {
+   "keyword": "frailty",
+   "n": 21,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 4.02
+  },
+  {
+   "keyword": "beta-3 adrenoceptor agonists",
+   "n": 112,
+   "begin": 2023,
+   "end": 2025,
+   "strength": 4.0
+  },
+  {
+   "keyword": "radiofrequency",
+   "n": 13,
+   "begin": 2024,
+   "end": 2025,
+   "strength": 3.84
+  },
+  {
+   "keyword": "depression",
+   "n": 73,
+   "begin": 2023,
+   "end": 2025,
+   "strength": 3.67
+  },
+  {
+   "keyword": "network meta-analysis",
+   "n": 17,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 3.42
+  },
+  {
+   "keyword": "obesity",
+   "n": 59,
+   "begin": 2024,
+   "end": 2025,
+   "strength": 3.32
+  },
+  {
+   "keyword": "tibial nerve stimulation",
+   "n": 190,
+   "begin": 2025,
+   "end": 2025,
+   "strength": 3.22
+  }
+ ],
+ "top_cocited": [
+  {
+   "reference": "Abrams P, 2002, NEUROUROL URODYNAM",
+   "local_citations": 1610
+  },
+  {
+   "reference": "Stewart WF, 2002, WORLD J UROL",
+   "local_citations": 1250
+  },
+  {
+   "reference": "Irwin DE, 2006, EUR UROL",
+   "local_citations": 951
+  },
+  {
+   "reference": "Milsom I, 2001, BJU INT",
+   "local_citations": 799
+  },
+  {
+   "reference": "Haylen BT, 2010, INT UROGYNECOL J",
+   "local_citations": 579
+  },
+  {
+   "reference": "Abrams P, 2003, UROLOGY",
+   "local_citations": 559
+  },
+  {
+   "reference": "Haylen BT, 2010, NEUROUROL URODYNAM",
+   "local_citations": 451
+  },
+  {
+   "reference": "Homma Y, 2006, UROLOGY",
+   "local_citations": 432
+  },
+  {
+   "reference": "Chapple CR, 2008, EUR UROL",
+   "local_citations": 402
+  },
+  {
+   "reference": "Coyne K, 2002, QUAL LIFE RES",
+   "local_citations": 358
+  }
+ ],
+ "reference_bursts_top15": [
+  {
+   "reference": "Lightner DJ, 2019, J UROLOGY",
+   "local_citations": 288,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 99.91
+  },
+  {
+   "reference": "Milsom I, 2001, BJU INT",
+   "local_citations": 799,
+   "begin": 2004,
+   "end": 2011,
+   "strength": 85.28
+  },
+  {
+   "reference": "Peyronnet B, 2019, EUR UROL",
+   "local_citations": 221,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 75.23
+  },
+  {
+   "reference": "Gormley EA, 2015, J UROLOGY",
+   "local_citations": 287,
+   "begin": 2017,
+   "end": 2020,
+   "strength": 53.37
+  },
+  {
+   "reference": "Van Kerrebroeck P, 2001, UROLOGY",
+   "local_citations": 179,
+   "begin": 2004,
+   "end": 2009,
+   "strength": 52.08
+  },
+  {
+   "reference": "Nambiar AK, 2022, EUR UROL",
+   "local_citations": 83,
+   "begin": 2023,
+   "end": 2025,
+   "strength": 41.76
+  },
+  {
+   "reference": "Diokno AC, 2003, MAYO CLIN PROC",
+   "local_citations": 137,
+   "begin": 2004,
+   "end": 2008,
+   "strength": 41.19
+  },
+  {
+   "reference": "Chapple CR, 2004, BJU INT",
+   "local_citations": 187,
+   "begin": 2005,
+   "end": 2009,
+   "strength": 40.79
+  },
+  {
+   "reference": "Cameron AP, 2024, J UROLOGY",
+   "local_citations": 69,
+   "begin": 2024,
+   "end": 2025,
+   "strength": 39.56
+  },
+  {
+   "reference": "Cardozo L, 2004, J UROLOGY",
+   "local_citations": 162,
+   "begin": 2005,
+   "end": 2011,
+   "strength": 38.97
+  },
+  {
+   "reference": "Chapple CR, 2005, EUR UROL",
+   "local_citations": 137,
+   "begin": 2006,
+   "end": 2012,
+   "strength": 37.72
+  },
+  {
+   "reference": "Khullar V, 2013, EUR UROL",
+   "local_citations": 221,
+   "begin": 2013,
+   "end": 2018,
+   "strength": 36.89
+  },
+  {
+   "reference": "D'Ancona C, 2019, NEUROUROL URODYNAM",
+   "local_citations": 108,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 34.24
+  },
+  {
+   "reference": "Abrams P, 2002, NEUROUROL URODYNAM",
+   "local_citations": 1610,
+   "begin": 2005,
+   "end": 2010,
+   "strength": 33.95
+  },
+  {
+   "reference": "Kelleher C, 2018, EUR UROL",
+   "local_citations": 108,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 32.82
+  }
+ ],
+ "reference_bursts_active_2025": [
+  {
+   "reference": "Lightner DJ, 2019, J UROLOGY",
+   "local_citations": 288,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 99.91
+  },
+  {
+   "reference": "Peyronnet B, 2019, EUR UROL",
+   "local_citations": 221,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 75.23
+  },
+  {
+   "reference": "Nambiar AK, 2022, EUR UROL",
+   "local_citations": 83,
+   "begin": 2023,
+   "end": 2025,
+   "strength": 41.76
+  },
+  {
+   "reference": "Cameron AP, 2024, J UROLOGY",
+   "local_citations": 69,
+   "begin": 2024,
+   "end": 2025,
+   "strength": 39.56
+  },
+  {
+   "reference": "D'Ancona C, 2019, NEUROUROL URODYNAM",
+   "local_citations": 108,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 34.24
+  },
+  {
+   "reference": "Kelleher C, 2018, EUR UROL",
+   "local_citations": 108,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 32.82
+  },
+  {
+   "reference": "Hsu LN, 2022, BIOMEDICINES",
+   "local_citations": 57,
+   "begin": 2023,
+   "end": 2025,
+   "strength": 28.8
+  },
+  {
+   "reference": "Coupland CAC, 2019, JAMA INTERN MED",
+   "local_citations": 83,
+   "begin": 2020,
+   "end": 2025,
+   "strength": 27.66
+  },
+  {
+   "reference": "Leron E, 2018, CURR UROL",
+   "local_citations": 77,
+   "begin": 2021,
+   "end": 2025,
+   "strength": 26.22
+  },
+  {
+   "reference": "Zhu SH, 2023, AM J MED",
+   "local_citations": 47,
+   "begin": 2024,
+   "end": 2025,
+   "strength": 25.44
+  }
+ ],
+ "avg_year_range": [
+  2008.3333333333333,
+  2024.4
+ ]
+}

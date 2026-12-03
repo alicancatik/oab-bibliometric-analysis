@@ -1,0 +1,186 @@
+id	label	x	y	cluster	weight<Occurrences>	score<Avg. pub. year>
+1	urinary incontinence	0.3457	-0.31	1	974	2016.02
+2	antimuscarinics	-1.0587	-0.5012	2	683	2014.31
+3	lower urinary tract symptoms	-0.0237	0.3203	5	651	2018.01
+4	botulinum toxin	-0.0106	-0.2162	1	495	2016.38
+5	urodynamics	0.3337	-0.1241	1	412	2015.53
+6	quality of life	0.667	-0.4159	4	397	2015.36
+7	stress urinary incontinence	1.4446	-0.0327	4	384	2016.92
+8	detrusor overactivity	-0.0902	0.4461	5	357	2013.93
+9	mirabegron	-1.0634	-0.2617	2	311	2019.32
+10	sacral neuromodulation	0.3525	-0.5566	1	272	2017.96
+11	benign prostatic hyperplasia	-0.4629	0.3569	5	267	2016.27
+12	nocturia	-0.2401	-0.4418	6	197	2016.79
+13	solifenacin	-1.0	-0.3899	2	190	2014.39
+14	tibial nerve stimulation	0.1812	-0.9973	1	190	2018.93
+15	pelvic organ prolapse	1.3233	-0.0012	4	166	2018.19
+16	older adults	-0.8961	-0.5941	2	156	2016.55
+17	interstitial cystitis/bladder pain syndrome	0.2509	1.2234	3	152	2016.78
+18	pediatrics	-0.1235	-0.9304	1	148	2017.55
+19	tolterodine	-1.242	-0.6384	2	145	2010.98
+20	neuromodulation	0.2162	-0.6262	1	142	2016.4
+21	neurogenic bladder	0.1406	0.0024	1	134	2016.34
+22	beta-3 adrenoceptor agonists	-1.38	-0.115	2	112	2019.29
+23	electrical stimulation	-0.0771	-0.7631	1	106	2015.65
+24	questionnaire	1.1576	-0.4581	4	106	2014.13
+25	nhanes	0.1251	-0.7414	6	100	2024.4
+26	multiple sclerosis	0.1105	-0.4183	1	99	2018.65
+27	mixed urinary incontinence	1.5546	-0.4534	4	96	2018.07
+28	oxybutynin	-1.4412	-0.2454	2	94	2011.85
+29	bladder outlet obstruction	-0.4431	0.6552	5	93	2013.87
+30	pelvic floor dysfunction	1.5596	-0.2891	4	88	2019.74
+31	randomized controlled trial	-0.3844	-1.0071	1	86	2018.47
+32	rat	-0.9001	1.3278	3	84	2014.04
+33	epidemiology	0.7424	-0.581	6	80	2014.86
+34	nerve growth factor	-0.1897	1.4681	3	79	2013.77
+35	urothelium	-0.7835	1.5408	3	79	2014.66
+36	voiding dysfunction	0.5862	-0.1329	1	79	2015.82
+37	fesoterodine	-1.6759	-0.3044	2	78	2013.64
+38	parkinson's disease	-0.1703	-0.2666	1	77	2017.05
+39	patient-reported outcomes	0.6633	-0.8159	4	74	2016.28
+40	urinary tract infection	0.6446	0.8788	3	74	2017.09
+41	depression	0.5133	0.1697	4	73	2018.48
+42	cystometry	-0.4617	0.9292	3	70	2015.46
+43	meta-analysis	-0.285	-1.1927	1	70	2019.31
+44	micturition	-1.0536	-0.0031	2	69	2015.12
+45	mid-urethral sling	1.8187	-0.1884	4	68	2017.96
+46	transcutaneous electrical nerve stimulation	0.0501	-1.1419	1	66	2018.47
+47	urinary frequency	0.6326	0.4671	7	64	2014.58
+48	urinary retention	0.6062	-0.7012	1	64	2016.45
+49	urinary microbiome	0.8463	1.1958	3	62	2020.42
+50	pelvic floor	0.9685	-0.7093	1	61	2017.16
+51	spinal cord injury	-0.1078	0.9781	3	61	2013.44
+52	cystitis	0.027	1.5216	3	60	2015.23
+53	bladder dysfunction	-0.006	0.6827	5	59	2016.66
+54	obesity	0.0976	0.2939	5	59	2018.03
+55	overactive bladder symptom score	0.8109	-0.2961	4	57	2018.44
+56	inflammation	-0.056	1.3585	3	54	2017.15
+57	pelvic floor muscle training	0.6481	-0.971	1	54	2016.78
+58	systematic review	-0.2355	-0.7799	1	54	2018.31
+59	beta-3 adrenoceptor	-1.7232	0.4561	2	53	2015.91
+60	muscarinic receptor	-1.5909	0.4903	2	53	2013.21
+61	urination disorders	-0.0842	-0.5236	1	53	2011.85
+62	urology	-0.3033	-0.6113	1	53	2019.0
+63	diabetes mellitus	-0.6409	0.6929	5	51	2016.96
+64	adverse events	-0.7719	-0.503	2	48	2017.92
+65	aging	-0.2478	0.4566	5	48	2016.73
+66	biomarker	0.3935	1.6481	3	48	2018.12
+67	vibegron	-1.2864	-0.4409	2	48	2022.15
+68	fecal incontinence	1.2721	-0.8198	1	47	2017.28
+69	darifenacin	-1.6005	-0.5554	2	45	2008.33
+70	detrusor	-0.5892	1.4696	3	45	2013.67
+71	menopause	1.2401	0.6806	7	45	2017.8
+72	lower urinary tract	0.1551	0.4043	5	44	2013.52
+73	lower urinary tract dysfunction	0.5117	-0.3956	1	44	2017.73
+74	urethra	0.3862	1.3534	3	44	2014.36
+75	constipation	0.4391	-1.0201	1	43	2014.51
+76	neurogenic detrusor overactivity	-0.4862	-0.3969	1	42	2015.83
+77	pain	0.1418	1.1856	3	42	2015.98
+78	persistence	-1.1981	-1.1241	2	41	2017.9
+79	complications	1.7556	-0.3772	4	40	2017.3
+80	dementia	-1.8117	-0.6103	2	40	2021.3
+81	nocturnal enuresis	0.3479	-0.8909	6	40	2017.15
+82	pharmacokinetics	-2.0961	-0.5995	2	40	2011.88
+83	propiverine	-1.9372	0.021	2	40	2013.05
+84	underactive bladder	0.39	0.4762	5	40	2020.15
+85	anxiety	1.4157	0.2678	4	39	2019.23
+86	prostate cancer	0.4316	0.995	5	39	2018.13
+87	trospium	-1.8956	-0.4229	2	39	2011.33
+88	imidafenacin	-1.7329	-0.0961	2	38	2013.84
+89	neurogenic	-0.2844	-0.0927	1	38	2013.11
+90	pharmacotherapy	-0.7383	0.085	5	38	2015.05
+91	stress	1.0177	0.479	4	38	2014.92
+92	tamsulosin	-1.708	0.1604	2	38	2016.95
+93	combination therapy	-0.9316	-0.9713	2	37	2017.11
+94	prostate	-0.2088	0.782	5	37	2015.0
+95	urinary symptoms	0.9968	-0.1028	1	37	2016.32
+96	cyclophosphamide	-0.8967	1.8531	3	36	2014.72
+97	erectile dysfunction	-0.2894	1.0772	5	36	2014.22
+98	sexual dysfunction	1.3824	0.6061	7	36	2018.44
+99	sexual function	1.0884	0.7588	7	36	2017.03
+100	smooth muscle	-1.0908	1.7568	3	34	2012.68
+101	suburethral slings	1.7762	0.6263	4	34	2015.38
+102	tension-free vaginal tape	2.0398	-0.0348	4	34	2013.79
+103	enuresis	0.6896	-1.3131	1	31	2015.16
+104	pregnancy	1.6647	-0.7654	1	31	2015.39
+105	cross-sectional study	0.0736	-1.7336	6	30	2024.17
+106	metabolic syndrome	-0.5056	1.0676	5	30	2018.93
+107	nocturnal polyuria	-0.1195	-1.246	6	30	2016.4
+108	oxidative stress	-0.9173	1.0594	5	30	2018.63
+109	validation	1.1656	-1.4016	4	30	2014.9
+110	autonomic nervous system	-0.6681	0.8988	3	29	2016.14
+111	implantable neurostimulators	-0.1821	-1.5315	1	28	2019.32
+112	cat	-0.8193	-1.4707	1	27	2015.3
+113	surgery	1.5958	0.2986	4	27	2017.59
+114	tolerability	-1.9776	-1.1182	2	27	2011.63
+115	women's health	0.9741	-1.2937	1	27	2019.48
+116	capsaicin	-0.5366	1.7196	3	26	2009.62
+117	clinical trial	-0.8364	-1.1159	2	26	2015.54
+118	idiopathic overactive bladder	0.0532	-1.4121	1	26	2018.42
+119	patient satisfaction	0.9759	-0.5263	4	26	2017.5
+120	prostatectomy	0.7115	1.409	5	26	2019.77
+121	stroke	-0.3647	-0.8305	1	26	2018.58
+122	adherence	-1.2971	-1.372	2	25	2018.4
+123	body mass index	0.1854	0.7185	5	25	2017.92
+124	pathophysiology	-0.3173	0.2734	5	25	2017.36
+125	afferent	-1.1159	1.3367	3	24	2015.46
+126	detrusor underactivity	0.4226	0.801	5	24	2017.75
+127	ultrasound	1.4415	-0.631	6	24	2016.54
+128	urinary bladder neck obstruction	0.1363	1.6668	3	24	2016.96
+129	animal model	-0.3521	1.2538	5	23	2015.39
+130	atp	-0.2469	2.0988	3	22	2017.0
+131	biofeedback	0.5294	-1.3559	1	22	2017.45
+132	bladder diary	1.0752	-0.8786	4	22	2014.68
+133	estrogen	1.1696	1.26	7	22	2015.77
+134	female sexual dysfunction	1.7003	0.0529	4	22	2015.36
+135	behavioral therapy	1.1536	-1.2319	4	21	2015.62
+136	dysfunctional voiding	0.3435	-1.42	1	21	2016.62
+137	frailty	-0.1527	0.0292	5	21	2021.76
+138	silodosin	-1.2303	0.6251	5	21	2019.19
+139	acupuncture	0.4087	-0.7248	1	20	2018.7
+140	bladder training	0.4415	-1.7366	1	20	2016.55
+141	guideline	0.3915	-1.2843	1	20	2017.05
+142	nitric oxide	-0.4014	1.7347	3	20	2017.4
+143	prolapse	2.1142	-0.4475	4	20	2014.3
+144	tadalafil	-1.2253	0.9388	5	20	2020.4
+145	uroflowmetry	0.7964	-1.0712	1	20	2017.8
+146	bladder cancer	0.4753	1.8639	3	18	2017.28
+147	chronic pelvic pain	1.5939	0.7252	4	18	2014.61
+148	desmopressin	-0.5496	-1.8608	6	18	2015.67
+149	receptors	-1.4604	0.5563	2	18	2010.28
+150	sensation	-1.1405	1.5805	3	18	2014.72
+151	sleep	-0.8582	-1.3111	6	18	2016.61
+152	urine	0.377	1.9911	3	18	2015.83
+153	urogynecology	1.328	-0.3129	4	18	2019.78
+154	alpha-blockers	-1.5767	-0.8217	2	17	2012.71
+155	bladder wall thickness	1.1615	0.1997	6	17	2015.35
+156	brain	-1.3645	0.247	2	17	2015.76
+157	cognition	-2.0552	-0.3333	2	17	2017.29
+158	covid-19	1.8481	0.3776	4	17	2022.41
+159	detrusor muscle	-1.615	1.185	3	17	2012.24
+160	network meta-analysis	-1.5646	-1.3722	2	17	2021.71
+161	pelvic pain	0.6726	1.2319	3	17	2018.94
+162	prostaglandins	-0.5623	2.193	3	17	2014.29
+163	refractory overactive bladder	-0.0104	-1.8125	1	17	2020.24
+164	sling	2.1206	-0.6297	4	17	2014.0
+165	survey	1.4875	-1.358	4	17	2015.82
+166	transobturator tape	2.2235	0.0234	4	17	2017.53
+167	urinary dysfunction	0.6962	0.0712	1	17	2019.0
+168	cognitive impairment	-2.3413	-0.5987	2	16	2020.81
+169	cost-effectiveness	-0.668	-1.6455	1	16	2014.12
+170	detrusor smooth muscle	-0.967	2.3277	3	16	2016.88
+171	falls	-1.917	-0.8482	2	16	2019.56
+172	genitourinary syndrome of menopause	2.0285	1.3577	7	16	2021.44
+173	radical prostatectomy	1.2579	0.913	5	16	2017.12
+174	trpv1	0.1156	1.9356	3	16	2014.38
+175	vitamin d	0.8599	-1.7099	6	16	2020.75
+176	vulvovaginal atrophy	1.8225	1.2317	7	16	2020.44
+177	cognitive function	-1.704	-0.92	2	15	2015.8
+178	hypertension	-1.0458	0.4481	5	15	2018.67
+179	ischemia	-0.7221	1.2217	5	15	2014.2
+180	king's health questionnaire	0.6331	-1.7119	4	15	2009.0
+181	liposomes	-0.1267	2.2491	3	15	2014.8
+182	long-term follow-up	2.6052	-0.2695	4	15	2019.13
+183	medication adherence	-1.659	-1.1928	2	15	2018.07
+184	muscarinic	-2.0634	0.1254	2	15	2008.4
+185	pelvic floor muscle	1.1225	-1.0743	1	15	2016.6

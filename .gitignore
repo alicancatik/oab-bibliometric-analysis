@@ -1,0 +1,5 @@
+raw/
+raw_urgeonly/
+__pycache__/
+out/
+data/*.pkl

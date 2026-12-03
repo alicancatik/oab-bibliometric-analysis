@@ -1,0 +1,1057 @@
+{
+ "annual": {
+  "total": 7952,
+  "y2004": 150,
+  "y2025": 542,
+  "peak_year": 2025,
+  "peak": 542,
+  "P1_n": 6514,
+  "P2_n": 1438,
+  "P1_mean": 342.8,
+  "P2_mean": 479.3,
+  "CAGR_2004_2025": 6.31,
+  "CAGR_P1": 6.94,
+  "CAGR_P2": 2.59,
+  "model": "negative binomial",
+  "dispersion": 5.36,
+  "APC": 4.77,
+  "APC_CI": [
+   3.98,
+   5.56
+  ],
+  "p": 8.196982927290616e-34,
+  "reviews_P1": 1021,
+  "reviews_P2": 211,
+  "y2019_2022": {
+   "2018": 417,
+   "2019": 410,
+   "2020": 423,
+   "2021": 471,
+   "2022": 502,
+   "2023": 429,
+   "2024": 467,
+   "2025": 542
+  }
+ },
+ "countries_top15": [
+  {
+   "CC": "USA",
+   "P1": 1878,
+   "P1_%": 28.91,
+   "Rank_P1": 1,
+   "P2": 328,
+   "P2_%": 22.83,
+   "Rank_P2": 1,
+   "Delta_pp": -6.08,
+   "MCP_%": 19.4,
+   "TC": 77356
+  },
+  {
+   "CC": "Japan",
+   "P1": 623,
+   "P1_%": 9.59,
+   "Rank_P1": 2,
+   "P2": 97,
+   "P2_%": 6.75,
+   "Rank_P2": 3,
+   "Delta_pp": -2.84,
+   "MCP_%": 8.6,
+   "TC": 14256
+  },
+  {
+   "CC": "UK",
+   "P1": 614,
+   "P1_%": 9.45,
+   "Rank_P1": 3,
+   "P2": 54,
+   "P2_%": 3.76,
+   "Rank_P2": 7,
+   "Delta_pp": -5.69,
+   "MCP_%": 37.9,
+   "TC": 26170
+  },
+  {
+   "CC": "China",
+   "P1": 333,
+   "P1_%": 5.13,
+   "Rank_P1": 4,
+   "P2": 279,
+   "P2_%": 19.42,
+   "Rank_P2": 2,
+   "Delta_pp": 14.29,
+   "MCP_%": 8.0,
+   "TC": 7217
+  },
+  {
+   "CC": "South Korea",
+   "P1": 285,
+   "P1_%": 4.39,
+   "Rank_P1": 6,
+   "P2": 63,
+   "P2_%": 4.38,
+   "Rank_P2": 5,
+   "Delta_pp": -0.01,
+   "MCP_%": 8.3,
+   "TC": 5104
+  },
+  {
+   "CC": "Taiwan",
+   "P1": 288,
+   "P1_%": 4.43,
+   "Rank_P1": 5,
+   "P2": 57,
+   "P2_%": 3.97,
+   "Rank_P2": 6,
+   "Delta_pp": -0.46,
+   "MCP_%": 17.1,
+   "TC": 7700
+  },
+  {
+   "CC": "Türkiye",
+   "P1": 244,
+   "P1_%": 3.76,
+   "Rank_P1": 7,
+   "P2": 72,
+   "P2_%": 5.01,
+   "Rank_P2": 4,
+   "Delta_pp": 1.25,
+   "MCP_%": 6.3,
+   "TC": 3722
+  },
+  {
+   "CC": "Italy",
+   "P1": 239,
+   "P1_%": 3.68,
+   "Rank_P1": 8,
+   "P2": 42,
+   "P2_%": 2.92,
+   "Rank_P2": 8,
+   "Delta_pp": -0.76,
+   "MCP_%": 25.6,
+   "TC": 7141
+  },
+  {
+   "CC": "Canada",
+   "P1": 201,
+   "P1_%": 3.09,
+   "Rank_P1": 10,
+   "P2": 36,
+   "P2_%": 2.51,
+   "Rank_P2": 10,
+   "Delta_pp": -0.58,
+   "MCP_%": 41.4,
+   "TC": 7128
+  },
+  {
+   "CC": "Netherlands",
+   "P1": 221,
+   "P1_%": 3.4,
+   "Rank_P1": 9,
+   "P2": 12,
+   "P2_%": 0.84,
+   "Rank_P2": 20,
+   "Delta_pp": -2.56,
+   "MCP_%": 38.2,
+   "TC": 8132
+  },
+  {
+   "CC": "Germany",
+   "P1": 192,
+   "P1_%": 2.96,
+   "Rank_P1": 11,
+   "P2": 29,
+   "P2_%": 2.02,
+   "Rank_P2": 13,
+   "Delta_pp": -0.94,
+   "MCP_%": 40.7,
+   "TC": 4640
+  },
+  {
+   "CC": "Brazil",
+   "P1": 180,
+   "P1_%": 2.77,
+   "Rank_P1": 12,
+   "P2": 30,
+   "P2_%": 2.09,
+   "Rank_P2": 12,
+   "Delta_pp": -0.68,
+   "MCP_%": 14.3,
+   "TC": 3650
+  },
+  {
+   "CC": "France",
+   "P1": 136,
+   "P1_%": 2.09,
+   "Rank_P1": 13,
+   "P2": 37,
+   "P2_%": 2.57,
+   "Rank_P2": 9,
+   "Delta_pp": 0.48,
+   "MCP_%": 23.1,
+   "TC": 4768
+  },
+  {
+   "CC": "Australia",
+   "P1": 109,
+   "P1_%": 1.68,
+   "Rank_P1": 14,
+   "P2": 23,
+   "P2_%": 1.6,
+   "Rank_P2": 15,
+   "Delta_pp": -0.08,
+   "MCP_%": 25.0,
+   "TC": 3788
+  },
+  {
+   "CC": "Poland",
+   "P1": 100,
+   "P1_%": 1.54,
+   "Rank_P1": 15,
+   "P2": 28,
+   "P2_%": 1.95,
+   "Rank_P2": 14,
+   "Delta_pp": 0.41,
+   "MCP_%": 14.1,
+   "TC": 1345
+  }
+ ],
+ "n_countries": 71,
+ "unknown_country": 19,
+ "MCP_rate": {
+  "P1": 22.4,
+  "P2": 19.7
+ },
+ "MCP_p": 0.02479697411606158,
+ "journals_top10": [
+  {
+   "SO": "NEUROUROLOGY AND URODYNAMICS",
+   "P1": 701,
+   "P2": 141,
+   "Total": 842,
+   "%": 10.59,
+   "TC": 19711
+  },
+  {
+   "SO": "INTERNATIONAL UROGYNECOLOGY JOURNAL",
+   "P1": 409,
+   "P2": 91,
+   "Total": 500,
+   "%": 6.29,
+   "TC": 9231
+  },
+  {
+   "SO": "JOURNAL OF UROLOGY",
+   "P1": 366,
+   "P2": 19,
+   "Total": 385,
+   "%": 4.84,
+   "TC": 21034
+  },
+  {
+   "SO": "BJU INTERNATIONAL",
+   "P1": 279,
+   "P2": 8,
+   "Total": 287,
+   "%": 3.61,
+   "TC": 14982
+  },
+  {
+   "SO": "UROLOGY",
+   "P1": 246,
+   "P2": 29,
+   "Total": 275,
+   "%": 3.46,
+   "TC": 10565
+  },
+  {
+   "SO": "LUTS-LOWER URINARY TRACT SYMPTOMS",
+   "P1": 162,
+   "P2": 28,
+   "Total": 190,
+   "%": 2.39,
+   "TC": 1932
+  },
+  {
+   "SO": "INTERNATIONAL JOURNAL OF UROLOGY",
+   "P1": 141,
+   "P2": 18,
+   "Total": 159,
+   "%": 2.0,
+   "TC": 3672
+  },
+  {
+   "SO": "EUROPEAN UROLOGY",
+   "P1": 144,
+   "P2": 1,
+   "Total": 145,
+   "%": 1.82,
+   "TC": 18308
+  },
+  {
+   "SO": "WORLD JOURNAL OF UROLOGY",
+   "P1": 86,
+   "P2": 39,
+   "Total": 125,
+   "%": 1.57,
+   "TC": 2199
+  },
+  {
+   "SO": "INTERNATIONAL NEUROUROLOGY JOURNAL",
+   "P1": 100,
+   "P2": 25,
+   "Total": 125,
+   "%": 1.57,
+   "TC": 1291
+  }
+ ],
+ "n_journals": 995,
+ "journals_top10_P2": [
+  {
+   "SO": "NEUROUROLOGY AND URODYNAMICS",
+   "P2": 141
+  },
+  {
+   "SO": "INTERNATIONAL UROGYNECOLOGY JOURNAL",
+   "P2": 91
+  },
+  {
+   "SO": "UROGYNECOLOGY",
+   "P2": 64
+  },
+  {
+   "SO": "SCIENTIFIC REPORTS",
+   "P2": 48
+  },
+  {
+   "SO": "WORLD JOURNAL OF UROLOGY",
+   "P2": 39
+  },
+  {
+   "SO": "JOURNAL OF CLINICAL MEDICINE",
+   "P2": 35
+  },
+  {
+   "SO": "UROLOGY",
+   "P2": 29
+  },
+  {
+   "SO": "LUTS-LOWER URINARY TRACT SYMPTOMS",
+   "P2": 28
+  },
+  {
+   "SO": "TOXINS",
+   "P2": 25
+  },
+  {
+   "SO": "INTERNATIONAL NEUROUROLOGY JOURNAL",
+   "P2": 25
+  }
+ ],
+ "top10_cited": [
+  {
+   "TI": "Population-based survey of urinary incontinence, overactive bladder, and other lower urinary tract symptoms in five countries: Results of the EPIC study",
+   "AU": "Irwin, DE",
+   "SO": "EUROPEAN UROLOGY",
+   "PY": 2006,
+   "TC": 2156,
+   "DT": "Article",
+   "UT": "WOS:000242412200026",
+   "DI": "10.1016/j.eururo.2006.09.019"
+  },
+  {
+   "TI": "Activation of Human Brown Adipose Tissue by a β3-Adrenergic Receptor Agonist",
+   "AU": "Cypess, AM",
+   "SO": "CELL METABOLISM",
+   "PY": 2015,
+   "TC": 914,
+   "DT": "Article",
+   "UT": "WOS:000347467900008",
+   "DI": "10.1016/j.cmet.2014.12.009"
+  },
+  {
+   "TI": "Worldwide prevalence estimates of lower urinary tract symptoms, overactive bladder, urinary incontinence and bladder outlet obstruction",
+   "AU": "Irwin, DE",
+   "SO": "BJU INTERNATIONAL",
+   "PY": 2011,
+   "TC": 889,
+   "DT": "Article",
+   "UT": "WOS:000294865100019",
+   "DI": "10.1111/j.1464-410X.2010.09993.x"
+  },
+  {
+   "TI": "EAU Guidelines on the Assessment of Non-neurogenic Male Lower Urinary Tract Symptoms including Benign Prostatic Obstruction",
+   "AU": "Gratzke, C",
+   "SO": "EUROPEAN UROLOGY",
+   "PY": 2015,
+   "TC": 792,
+   "DT": "Article",
+   "UT": "WOS:000353808900025",
+   "DI": "10.1016/j.eururo.2014.12.038"
+  },
+  {
+   "TI": "Surgical management of pelvic organ prolapse in women",
+   "AU": "Maher, C",
+   "SO": "COCHRANE DATABASE OF SYSTEMATIC REVIEWS",
+   "PY": 2013,
+   "TC": 738,
+   "DT": "Review",
+   "UT": "WOS:000320654400013",
+   "DI": "10.1002/14651858.CD004014.pub5"
+  },
+  {
+   "TI": "The impact of overactive bladder, incontinence and other lower urinary tract symptoms on quality of life, work productivity, sexuality and emotional well-being in men and women: results from the EPIC study",
+   "AU": "Coyne, KS",
+   "SO": "BJU INTERNATIONAL",
+   "PY": 2008,
+   "TC": 691,
+   "DT": "Article",
+   "UT": "WOS:000255476200012",
+   "DI": "10.1111/j.1464-410X.2008.07601.x"
+  },
+  {
+   "TI": "Symptom assessment tool for overactive bladder syndrome- Overactive bladder symptom score",
+   "AU": "Homma, Y",
+   "SO": "UROLOGY",
+   "PY": 2006,
+   "TC": 684,
+   "DT": "Article",
+   "UT": "WOS:000240565800020",
+   "DI": "10.1016/j.urology.2006.02.042"
+  },
+  {
+   "TI": "Urine Is Not Sterile: Use of Enhanced Urine Culture Techniques To Detect Resident Bacterial Flora in the Adult Female Bladder",
+   "AU": "Hilt, EE",
+   "SO": "JOURNAL OF CLINICAL MICROBIOLOGY",
+   "PY": 2014,
+   "TC": 635,
+   "DT": "Article",
+   "UT": "WOS:000332164200023",
+   "DI": "10.1128/JCM.02876-13"
+  },
+  {
+   "TI": "The effects of antimuscarinic treatments in overactive bladder: An update of a systematic review and meta-analysis",
+   "AU": "Chapple, CR",
+   "SO": "EUROPEAN UROLOGY",
+   "PY": 2008,
+   "TC": 617,
+   "DT": "Review",
+   "UT": "WOS:000258991200011",
+   "DI": "10.1016/j.eururo.2008.06.047"
+  },
+  {
+   "TI": "The Female Urinary Microbiome: a Comparison of Women with and without Urgency Urinary Incontinence",
+   "AU": "Pearce, MM",
+   "SO": "MBIO",
+   "PY": 2014,
+   "TC": 566,
+   "DT": "Article",
+   "UT": "WOS:000341588100052",
+   "DI": "10.1128/mBio.01283-14"
+  }
+ ],
+ "top10_cited_P2": [
+  {
+   "TI": "The AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder",
+   "AU": "Cameron, AP",
+   "SO": "JOURNAL OF UROLOGY",
+   "PY": 2024,
+   "TC": 218
+  },
+  {
+   "TI": "Simultaneous quantification of mirabegron and vibegron in human plasma by HPLC-MS/MS and its application in the clinical determination in patients with tumors associated with overactive bladder",
+   "AU": "Lou, YT",
+   "SO": "JOURNAL OF PHARMACEUTICAL AND BIOMEDICAL ANALYSIS",
+   "PY": 2024,
+   "TC": 117
+  },
+  {
+   "TI": "Lower Urinary Tract Symptoms in Men A Review",
+   "AU": "Wei, JT",
+   "SO": "JAMA-JOURNAL OF THE AMERICAN MEDICAL ASSOCIATION",
+   "PY": 2025,
+   "TC": 69
+  },
+  {
+   "TI": "Prevalence and impact on daily life of lower urinary tract symptoms in Japan: Results of the 2023 Japan Community Health Survey (JaCS 2023)",
+   "AU": "Mitsui, T",
+   "SO": "INTERNATIONAL JOURNAL OF UROLOGY",
+   "PY": 2024,
+   "TC": 65
+  },
+  {
+   "TI": "Relationship Between Marijuana Use and Overactive Bladder (OAB): A Cross-Sectional Research of NHANES 2005 to 2018",
+   "AU": "Zhu, SH",
+   "SO": "AMERICAN JOURNAL OF MEDICINE",
+   "PY": 2023,
+   "TC": 63
+  },
+  {
+   "TI": "Urinary Incontinence and Pelvic Organ Prolapse in Women",
+   "AU": "Tunn, R",
+   "SO": "DEUTSCHES ARZTEBLATT INTERNATIONAL",
+   "PY": 2023,
+   "TC": 62
+  },
+  {
+   "TI": "Latest Evidence on Post-Prostatectomy Urinary Incontinence",
+   "AU": "Gacci, M",
+   "SO": "JOURNAL OF CLINICAL MEDICINE",
+   "PY": 2023,
+   "TC": 61
+  },
+  {
+   "TI": "Global Prevalence of Overactive Bladder: A Systematic Review and Meta-analysis",
+   "AU": "Zhang, L",
+   "SO": "INTERNATIONAL UROGYNECOLOGY JOURNAL",
+   "PY": 2025,
+   "TC": 59
+  },
+  {
+   "TI": "A Randomized Trial of Shunting for Idiopathic Normal-Pressure Hydrocephalus",
+   "AU": "Luciano, MG",
+   "SO": "NEW ENGLAND JOURNAL OF MEDICINE",
+   "PY": 2025,
+   "TC": 58
+  },
+  {
+   "TI": "The association between overactive bladder and systemic immunity-inflammation index: a cross-sectional study of NHANES 2005 to 2018",
+   "AU": "Wei, BN",
+   "SO": "SCIENTIFIC REPORTS",
+   "PY": 2024,
+   "TC": 52
+  }
+ ],
+ "citations": {
+  "total": 205235,
+  "mean": 25.8,
+  "median": 12.0,
+  "h_index": 151
+ },
+ "kw_records_with_DE": {
+  "P1": 5497,
+  "P2": 1270
+ },
+ "kw_top20_P1": [
+  {
+   "kw": "urinary incontinence",
+   "P1": 805,
+   "P1_per1000": 146.4
+  },
+  {
+   "kw": "antimuscarinics",
+   "P1": 613,
+   "P1_per1000": 111.5
+  },
+  {
+   "kw": "lower urinary tract symptoms",
+   "P1": 517,
+   "P1_per1000": 94.1
+  },
+  {
+   "kw": "botulinum toxin",
+   "P1": 402,
+   "P1_per1000": 73.1
+  },
+  {
+   "kw": "urodynamics",
+   "P1": 357,
+   "P1_per1000": 64.9
+  },
+  {
+   "kw": "quality of life",
+   "P1": 347,
+   "P1_per1000": 63.1
+  },
+  {
+   "kw": "detrusor overactivity",
+   "P1": 330,
+   "P1_per1000": 60.0
+  },
+  {
+   "kw": "stress urinary incontinence",
+   "P1": 310,
+   "P1_per1000": 56.4
+  },
+  {
+   "kw": "mirabegron",
+   "P1": 230,
+   "P1_per1000": 41.8
+  },
+  {
+   "kw": "benign prostatic hyperplasia",
+   "P1": 225,
+   "P1_per1000": 40.9
+  },
+  {
+   "kw": "sacral neuromodulation",
+   "P1": 217,
+   "P1_per1000": 39.5
+  },
+  {
+   "kw": "solifenacin",
+   "P1": 166,
+   "P1_per1000": 30.2
+  },
+  {
+   "kw": "nocturia",
+   "P1": 156,
+   "P1_per1000": 28.4
+  },
+  {
+   "kw": "tibial nerve stimulation",
+   "P1": 144,
+   "P1_per1000": 26.2
+  },
+  {
+   "kw": "tolterodine",
+   "P1": 136,
+   "P1_per1000": 24.7
+  },
+  {
+   "kw": "pelvic organ prolapse",
+   "P1": 132,
+   "P1_per1000": 24.0
+  },
+  {
+   "kw": "interstitial cystitis/bladder pain syndrome",
+   "P1": 124,
+   "P1_per1000": 22.6
+  },
+  {
+   "kw": "older adults",
+   "P1": 123,
+   "P1_per1000": 22.4
+  },
+  {
+   "kw": "pediatrics",
+   "P1": 119,
+   "P1_per1000": 21.6
+  },
+  {
+   "kw": "neuromodulation",
+   "P1": 118,
+   "P1_per1000": 21.5
+  }
+ ],
+ "kw_top20_P2": [
+  {
+   "kw": "urinary incontinence",
+   "P2": 169,
+   "P2_per1000": 133.1
+  },
+  {
+   "kw": "lower urinary tract symptoms",
+   "P2": 134,
+   "P2_per1000": 105.5
+  },
+  {
+   "kw": "nhanes",
+   "P2": 94,
+   "P2_per1000": 74.0
+  },
+  {
+   "kw": "botulinum toxin",
+   "P2": 93,
+   "P2_per1000": 73.2
+  },
+  {
+   "kw": "mirabegron",
+   "P2": 81,
+   "P2_per1000": 63.8
+  },
+  {
+   "kw": "stress urinary incontinence",
+   "P2": 74,
+   "P2_per1000": 58.3
+  },
+  {
+   "kw": "antimuscarinics",
+   "P2": 70,
+   "P2_per1000": 55.1
+  },
+  {
+   "kw": "urodynamics",
+   "P2": 55,
+   "P2_per1000": 43.3
+  },
+  {
+   "kw": "sacral neuromodulation",
+   "P2": 55,
+   "P2_per1000": 43.3
+  },
+  {
+   "kw": "quality of life",
+   "P2": 50,
+   "P2_per1000": 39.4
+  },
+  {
+   "kw": "tibial nerve stimulation",
+   "P2": 46,
+   "P2_per1000": 36.2
+  },
+  {
+   "kw": "benign prostatic hyperplasia",
+   "P2": 42,
+   "P2_per1000": 33.1
+  },
+  {
+   "kw": "nocturia",
+   "P2": 41,
+   "P2_per1000": 32.3
+  },
+  {
+   "kw": "beta-3 adrenoceptor agonists",
+   "P2": 36,
+   "P2_per1000": 28.3
+  },
+  {
+   "kw": "pelvic organ prolapse",
+   "P2": 34,
+   "P2_per1000": 26.8
+  },
+  {
+   "kw": "older adults",
+   "P2": 33,
+   "P2_per1000": 26.0
+  },
+  {
+   "kw": "pelvic floor dysfunction",
+   "P2": 32,
+   "P2_per1000": 25.2
+  },
+  {
+   "kw": "pediatrics",
+   "P2": 29,
+   "P2_per1000": 22.8
+  },
+  {
+   "kw": "interstitial cystitis/bladder pain syndrome",
+   "P2": 28,
+   "P2_per1000": 22.0
+  },
+  {
+   "kw": "neurogenic bladder",
+   "P2": 28,
+   "P2_per1000": 22.0
+  }
+ ],
+ "kw_emerging": [
+  {
+   "kw": "nhanes",
+   "P1": 6,
+   "P2": 94,
+   "P1_per1000": 1.1,
+   "P2_per1000": 74.0,
+   "ratio": 67.8108,
+   "p": 0.0
+  },
+  {
+   "kw": "cross-sectional study",
+   "P1": 4,
+   "P2": 26,
+   "P1_per1000": 0.7,
+   "P2_per1000": 20.5,
+   "ratio": 28.1343,
+   "p": 0.0
+  },
+  {
+   "kw": "sarcopenia",
+   "P1": 3,
+   "P2": 7,
+   "P1_per1000": 0.5,
+   "P2_per1000": 5.5,
+   "ratio": 10.0995,
+   "p": 0.0006
+  },
+  {
+   "kw": "machine learning",
+   "P1": 4,
+   "P2": 9,
+   "P1_per1000": 0.7,
+   "P2_per1000": 7.1,
+   "ratio": 9.7388,
+   "p": 0.0001
+  },
+  {
+   "kw": "radiofrequency",
+   "P1": 5,
+   "P2": 8,
+   "P1_per1000": 0.9,
+   "P2_per1000": 6.3,
+   "ratio": 6.9254,
+   "p": 0.0008
+  },
+  {
+   "kw": "magnetic stimulation",
+   "P1": 7,
+   "P2": 7,
+   "P1_per1000": 1.3,
+   "P2_per1000": 5.5,
+   "ratio": 4.3283,
+   "p": 0.0081
+  },
+  {
+   "kw": "vibegron",
+   "P1": 25,
+   "P2": 23,
+   "P1_per1000": 4.5,
+   "P2_per1000": 18.1,
+   "ratio": 3.9821,
+   "p": 0.0
+  },
+  {
+   "kw": "frailty",
+   "P1": 11,
+   "P2": 10,
+   "P1_per1000": 2.0,
+   "P2_per1000": 7.9,
+   "ratio": 3.9349,
+   "p": 0.0025
+  },
+  {
+   "kw": "network meta-analysis",
+   "P1": 9,
+   "P2": 8,
+   "P1_per1000": 1.6,
+   "P2_per1000": 6.3,
+   "ratio": 3.8474,
+   "p": 0.0073
+  },
+  {
+   "kw": "metabolic syndrome",
+   "P1": 18,
+   "P2": 12,
+   "P1_per1000": 3.3,
+   "P2_per1000": 9.4,
+   "ratio": 2.8856,
+   "p": 0.0055
+  },
+  {
+   "kw": "underactive bladder",
+   "P1": 25,
+   "P2": 15,
+   "P1_per1000": 4.5,
+   "P2_per1000": 11.8,
+   "ratio": 2.597,
+   "p": 0.0042
+  },
+  {
+   "kw": "pelvic floor dysfunction",
+   "P1": 56,
+   "P2": 32,
+   "P1_per1000": 10.2,
+   "P2_per1000": 25.2,
+   "ratio": 2.4733,
+   "p": 0.0001
+  },
+  {
+   "kw": "depression",
+   "P1": 48,
+   "P2": 25,
+   "P1_per1000": 8.7,
+   "P2_per1000": 19.7,
+   "ratio": 2.2543,
+   "p": 0.0012
+  },
+  {
+   "kw": "beta-3 adrenoceptor agonists",
+   "P1": 76,
+   "P2": 36,
+   "P1_per1000": 13.8,
+   "P2_per1000": 28.3,
+   "ratio": 2.0503,
+   "p": 0.0004
+  }
+ ],
+ "kw_declining": [
+  {
+   "kw": "constipation",
+   "P1": 42,
+   "P2": 1,
+   "P1_per1000": 7.6,
+   "P2_per1000": 0.8,
+   "ratio": 0.103
+  },
+  {
+   "kw": "trospium",
+   "P1": 38,
+   "P2": 1,
+   "P1_per1000": 6.9,
+   "P2_per1000": 0.8,
+   "ratio": 0.114
+  },
+  {
+   "kw": "tension-free vaginal tape",
+   "P1": 33,
+   "P2": 1,
+   "P1_per1000": 6.0,
+   "P2_per1000": 0.8,
+   "ratio": 0.131
+  },
+  {
+   "kw": "urination disorders",
+   "P1": 51,
+   "P2": 2,
+   "P1_per1000": 9.3,
+   "P2_per1000": 1.6,
+   "ratio": 0.17
+  },
+  {
+   "kw": "nerve growth factor",
+   "P1": 76,
+   "P2": 3,
+   "P1_per1000": 13.8,
+   "P2_per1000": 2.4,
+   "ratio": 0.171
+  },
+  {
+   "kw": "darifenacin",
+   "P1": 43,
+   "P2": 2,
+   "P1_per1000": 7.8,
+   "P2_per1000": 1.6,
+   "ratio": 0.201
+  },
+  {
+   "kw": "fesoterodine",
+   "P1": 74,
+   "P2": 4,
+   "P1_per1000": 13.5,
+   "P2_per1000": 3.1,
+   "ratio": 0.234
+  },
+  {
+   "kw": "stress",
+   "P1": 36,
+   "P2": 2,
+   "P1_per1000": 6.5,
+   "P2_per1000": 1.6,
+   "ratio": 0.24
+  },
+  {
+   "kw": "tolterodine",
+   "P1": 136,
+   "P2": 9,
+   "P1_per1000": 24.7,
+   "P2_per1000": 7.1,
+   "ratio": 0.286
+  },
+  {
+   "kw": "bladder outlet obstruction",
+   "P1": 87,
+   "P2": 6,
+   "P1_per1000": 15.8,
+   "P2_per1000": 4.7,
+   "ratio": 0.299
+  },
+  {
+   "kw": "questionnaire",
+   "P1": 99,
+   "P2": 7,
+   "P1_per1000": 18.0,
+   "P2_per1000": 5.5,
+   "ratio": 0.306
+  },
+  {
+   "kw": "detrusor overactivity",
+   "P1": 330,
+   "P2": 27,
+   "P1_per1000": 60.0,
+   "P2_per1000": 21.3,
+   "ratio": 0.354
+  },
+  {
+   "kw": "pharmacotherapy",
+   "P1": 35,
+   "P2": 3,
+   "P1_per1000": 6.4,
+   "P2_per1000": 2.4,
+   "ratio": 0.371
+  },
+  {
+   "kw": "neurogenic",
+   "P1": 35,
+   "P2": 3,
+   "P1_per1000": 6.4,
+   "P2_per1000": 2.4,
+   "ratio": 0.371
+  },
+  {
+   "kw": "rat",
+   "P1": 77,
+   "P2": 7,
+   "P1_per1000": 14.0,
+   "P2_per1000": 5.5,
+   "ratio": 0.393
+  }
+ ],
+ "themes_period": [
+  {
+   "tema": "Beta-3 agonistleri",
+   "P1_n": 571,
+   "P1_per1000": 87.7,
+   "P2_n": 196,
+   "P2_per1000": 136.3,
+   "RR": 1.55,
+   "p": 2.0718024523723643e-08
+  },
+  {
+   "tema": "Antikolinerjik yük ve biliş",
+   "P1_n": 139,
+   "P1_per1000": 21.3,
+   "P2_n": 42,
+   "P2_per1000": 29.2,
+   "RR": 1.37,
+   "p": 0.08669844394842541
+  },
+  {
+   "tema": "Tibial sinir stimülasyonu",
+   "P1_n": 257,
+   "P1_per1000": 39.5,
+   "P2_n": 88,
+   "P2_per1000": 61.2,
+   "RR": 1.55,
+   "p": 0.0003287900258621271
+  },
+  {
+   "tema": "Onabotulinumtoksin A",
+   "P1_n": 642,
+   "P1_per1000": 98.6,
+   "P2_n": 157,
+   "P2_per1000": 109.2,
+   "RR": 1.11,
+   "p": 0.24433063093866098
+  },
+  {
+   "tema": "Sakral nöromodülasyon",
+   "P1_n": 385,
+   "P1_per1000": 59.1,
+   "P2_n": 99,
+   "P2_per1000": 68.8,
+   "RR": 1.16,
+   "p": 0.18102836365254368
+  }
+ ],
+ "doctypes": {
+  "Article": 6720,
+  "Review": 1232
+ },
+ "first_year_records": [
+  {
+   "TI": "Pharmacology of the lower urinary tract: Basis for current and future treatments of urinary incontinence",
+   "TC": 391
+  },
+  {
+   "TI": "Antimuscarinics for treatment of overactive bladder",
+   "TC": 332
+  },
+  {
+   "TI": "Drug therapy - Management of overactive bladder",
+   "TC": 320
+  }
+ ],
+ "languages": {
+  "English": 7951,
+  "English Estonian": 1
+ }
+}

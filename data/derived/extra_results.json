@@ -1,0 +1,50 @@
+{
+ "nhanes_by_period": {
+  "P1": 12,
+  "P2": 124
+ },
+ "nhanes_P2_by_country": {
+  "China": 117,
+  "USA": 3,
+  "South Korea": 3,
+  "Germany": 1
+ },
+ "china_share_P2_excl_nhanes": 12.3,
+ "MCP_P2_excl_nhanes": 21.0,
+ "country_annual_mean": {
+  "USA": [
+   98.8,
+   109.3
+  ],
+  "Japan": [
+   32.8,
+   32.3
+  ],
+  "UK": [
+   32.3,
+   18.0
+  ],
+  "Netherlands": [
+   11.6,
+   4.0
+  ],
+  "China": [
+   17.5,
+   93.0
+  ],
+  "Türkiye": [
+   12.8,
+   24.0
+  ]
+ },
+ "reviews_SR_MA": {
+  "P1": [
+   209,
+   1021
+  ],
+  "P2": [
+   74,
+   211
+  ]
+ }
+}
