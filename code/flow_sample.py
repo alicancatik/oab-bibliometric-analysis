@@ -22,7 +22,7 @@ B=pool.loc[rng.choice(pool.index,100,replace=False)].assign(katman="B: yalnız u
 S=pd.concat([A,B]).sample(frac=1,random_state=7).reset_index(drop=True)
 S["SiraNo"]=range(1,len(S)+1)
 S[["SiraNo","UT","katman"]].to_csv("data/sample_key.csv",index=False)  # hidden key
-for who in ["Ubeyd_Sungur","Alican_Catik"]:
+for who in ["Degerlendirici_1","Degerlendirici_2"]:
     wb=Workbook(); ws=wb.active; ws.title="Tarama"
     hdr=["Sıra","Başlık","Özet","Yıl","Dergi","Karar","Not"]; ws.append(hdr)
     for _,r in S.iterrows(): ws.append([r.SiraNo,r.TI,r.get("AB",""),int(r.PY),r.SO,"",""])
