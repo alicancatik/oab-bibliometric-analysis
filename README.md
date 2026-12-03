@@ -4,9 +4,9 @@
 
 Yazarlar / Authors: Ubeyd Sungur, Alican Çatık — Sağlık Bilimleri Üniversitesi, Bakırköy Dr. Sadi Konuk Eğitim ve Araştırma Hastanesi, Üroloji Kliniği, İstanbul
 
-Bu depo, "Aşırı aktif mesane araştırmalarında küresel eğilimler ve dönemsel değişim (2004–2025): bibliyometrik analiz" çalışmasının analiz kodunu, analiz edilen kayıtların Web of Science erişim numaralarını, türetilmiş tabloları ve şekilleri içerir. Sürüm `v1.3-R1`, birinci revizyonda (Aralık 2026) kullanılan sürümdür.
+Bu depo, "Aşırı aktif mesane araştırmalarında küresel eğilimler ve dönemsel değişim (2004–2025): bibliyometrik analiz" çalışmasının analiz kodunu, analiz edilen kayıtların Web of Science erişim numaralarını, türetilmiş tabloları ve şekilleri içerir. Bu sürüm birinci revizyonda (Aralık 2026) kullanılan sürümdür.
 
-This repository contains the analysis code, the Web of Science accession numbers (UT) of all analysed records, derived tables and figures. Release `v1.3-R1` is the version used for the first revision (December 2026).
+This repository contains the analysis code, the Web of Science accession numbers (UT) of all analysed records, derived tables and figures. This is the version used for the first revision (December 2026).
 
 ## Veri kaynağı / Data source
 
