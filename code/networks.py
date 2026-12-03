@@ -135,6 +135,15 @@ draw_network(axes[1], nodes, occ, pos, G, lambda k: cmap(norm(avg_year[k])), n_l
 axes[1].set_title("B. Average publication year", loc="left", fontsize=9, color=INK)
 cb = fig.colorbar(cm.ScalarMappable(norm=norm, cmap=cmap), ax=axes[1], fraction=0.035, pad=0.01); cb.set_label("Average publication year", fontsize=7); cb.ax.tick_params(labelsize=7)
 fig.tight_layout(rect=(0, 0.07, 1, 1)); fig.savefig("out/fig/Figure4_keyword_network.png", dpi=300); plt.close()
+# separate panels (journal requires subunits as separate files)
+fig, ax = plt.subplots(figsize=(7.2, 6.6))
+draw_network(ax, nodes, occ, pos, G, lambda k: CAT[(clus[k] - 1) % len(CAT)], n_labels=40, force=FORCE)
+fig.legend(handles=handles, frameon=False, fontsize=7, loc="lower center", ncol=2, bbox_to_anchor=(0.5, 0.0))
+fig.tight_layout(rect=(0, 0.12, 1, 1)); fig.savefig("out/fig/Figure4A_keyword_clusters.png", dpi=300); plt.close()
+fig, ax = plt.subplots(figsize=(7.2, 6.0))
+draw_network(ax, nodes, occ, pos, G, lambda k: cmap(norm(avg_year[k])), n_labels=40, force=FORCE)
+cb = fig.colorbar(cm.ScalarMappable(norm=norm, cmap=cmap), ax=ax, fraction=0.035, pad=0.01); cb.set_label("Average publication year", fontsize=7); cb.ax.tick_params(labelsize=7)
+fig.tight_layout(); fig.savefig("out/fig/Figure4B_keyword_time_overlay.png", dpi=300); plt.close()
 
 # ---------------- 2. country collaboration ----------------
 csets = [s for s in an.CALL]
@@ -240,6 +249,11 @@ burst_panel(axes[0], KB, "keyword", "A. Keywords")
 burst_panel(axes[1], RB, "reference", "B. Cited references")
 fig.text(0.99, 0.01, "Red: burst period · number on the right: burst strength (Kleinberg)", ha="right", fontsize=7, color=MUTED)
 fig.tight_layout(rect=(0, 0.03, 1, 1)); fig.savefig("out/fig/Figure5_bursts.png", dpi=300); plt.close()
+for df_, col_, name_, w_ in [(KB, "keyword", "Figure5A_keyword_bursts", 5.6), (RB, "reference", "Figure5B_reference_bursts", 6.4)]:
+    fig, ax = plt.subplots(figsize=(w_, 5.4))
+    burst_panel(ax, df_, col_, "")
+    fig.text(0.99, 0.01, "Red: burst period · number on the right: burst strength (Kleinberg)", ha="right", fontsize=7, color=MUTED)
+    fig.tight_layout(rect=(0, 0.03, 1, 1)); fig.savefig(f"out/fig/{name_}.png", dpi=300); plt.close()
 
 # ---------------- country network figure ----------------
 TR = {}  # English country names kept as in WoS

@@ -39,7 +39,7 @@ code/
   figures.py, flow.py   Figures
   terms.py, flow_sample.py  Term contribution table; precision sample (seed 20261031) and screening forms
 data/derived/           Derived tables (CSV/JSON), VOSviewer files, accession numbers of the analysis set, screening consensus decisions
-figures/                Figures 1–5 of the article and two extra figures (300 dpi PNG)
+figures/                Figures 1–5 of the article (Figures 4 and 5 also as separate panels A/B) and two extra figures (300 dpi PNG)
 reporting/              BIBLIO checklist
 ```
 
