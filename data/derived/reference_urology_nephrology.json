@@ -1,0 +1,8 @@
+{"source": "Web of Science Core Collection (SCI-EXPANDED + SSCI), retrieved 2026-12-03 via Analyze Results",
+ "query": "WC=(Urology & Nephrology) AND DT=(Article OR Review) AND LA=(English); year = Final Publication Year",
+ "annual_final_year": {"2004":7748,"2005":8016,"2006":8747,"2007":8931,"2008":9396,"2009":9462,"2010":9406,"2011":9803,"2012":9962,"2013":10045,"2014":9821,"2015":9562,"2016":9409,"2017":9968,"2018":10069,"2019":10088,"2020":10686,"2021":11525,"2022":10498,"2023":10309,"2024":11075,"2025":12025},
+ "P1_total": 183142, "P1_no_country": 723, "P2_total": 33409, "P2_no_country": 26,
+ "countries_all_authors": {
+  "P1": {"USA":70427,"China":14379,"Japan":14238,"England":13484,"Scotland":1524,"Wales":501,"North Ireland":313,"South Korea":5425,"Taiwan":3171,"Türkiye":7433,"Italy":13385,"Netherlands":7630,"Canada":12082,"France":8530,"Germany":13785},
+  "P2": {"USA":10677,"China":7246,"Japan":2376,"England":2623,"Scotland":313,"Wales":72,"North Ireland":64,"South Korea":1041,"Taiwan":442,"Türkiye":1893,"Italy":3060,"Netherlands":1551,"Canada":2280,"France":2271,"Germany":2354}},
+ "notes": "Türkiye = TURKEY + TURKIYE entries. UK = sum of England, Scotland, Wales, North Ireland (records with authors from more than one UK nation counted more than once)."}

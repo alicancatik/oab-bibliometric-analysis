@@ -42,6 +42,7 @@ code/
   revision.py           Yayın yılı kuralı, 2023 düşüşü, kesinlik GA'ları, tema RR/GA ve segmentli model, ülke farkları (Newcombe GA)
   networks.py           Anahtar kelime ağı (Leiden, 100 başlangıç), ülke işbirliği ağı, Kleinberg patlamaları
   sensitivity_rev.py    8 terimli set ile duyarlılık analizi
+  reference_series.py   Referans seri: WoS Urology & Nephrology yıllık sayıları ve ülke payları (göreli pay, offset model)
   figures.py, flow.py   Şekiller
   terms.py, flow_sample.py  Terim katkısı tablosu; kesinlik örneklemi (seed 20261031) ve tarama formları
 data/derived/           Türetilmiş tablolar (CSV/JSON), VOSviewer dosyaları, analiz setinin erişim numaraları, tarama ortak kararları
@@ -63,6 +64,7 @@ python code/revision.py
 python code/networks.py
 python code/figures.py
 python code/sensitivity_rev.py
+python code/reference_series.py
 ```
 
 Ortam / environment: Python 3.13, pandas 3.0, NumPy 2.5, SciPy 1.18, statsmodels 0.15, NetworkX 3.7, python-igraph 1.0, leidenalg 0.12, matplotlib 3.11.
