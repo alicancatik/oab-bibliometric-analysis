@@ -256,7 +256,7 @@
  },
  "themes_rr": [
   {
-   "theme": "Beta-3 agonistleri",
+   "theme": "Beta-3 agonists",
    "reference": "P1",
    "ref_n": 571,
    "ref_total": 6514,
@@ -271,7 +271,7 @@
    "q_BH": 0.0
   },
   {
-   "theme": "Beta-3 agonistleri",
+   "theme": "Beta-3 agonists",
    "reference": "2020-2022",
    "ref_n": 191,
    "ref_total": 1396,
@@ -286,7 +286,7 @@
    "q_BH": 0.9679
   },
   {
-   "theme": "Antikolinerjik yük ve biliş",
+   "theme": "Anticholinergic burden and cognition",
    "reference": "P1",
    "ref_n": 139,
    "ref_total": 6514,
@@ -301,7 +301,7 @@
    "q_BH": 0.117
   },
   {
-   "theme": "Antikolinerjik yük ve biliş",
+   "theme": "Anticholinergic burden and cognition",
    "reference": "2020-2022",
    "ref_n": 49,
    "ref_total": 1396,
@@ -316,7 +316,7 @@
    "q_BH": 0.6227
   },
   {
-   "theme": "Tibial sinir stimülasyonu",
+   "theme": "Tibial nerve stimulation",
    "reference": "P1",
    "ref_n": 257,
    "ref_total": 6514,
@@ -331,7 +331,7 @@
    "q_BH": 0.0006
   },
   {
-   "theme": "Tibial sinir stimülasyonu",
+   "theme": "Tibial nerve stimulation",
    "reference": "2020-2022",
    "ref_n": 102,
    "ref_total": 1396,
@@ -346,7 +346,7 @@
    "q_BH": 0.5523
   },
   {
-   "theme": "Onabotulinumtoksin A",
+   "theme": "OnabotulinumtoxinA",
    "reference": "P1",
    "ref_n": 642,
    "ref_total": 6514,
@@ -361,7 +361,7 @@
    "q_BH": 0.2252
   },
   {
-   "theme": "Onabotulinumtoksin A",
+   "theme": "OnabotulinumtoxinA",
    "reference": "2020-2022",
    "ref_n": 142,
    "ref_total": 1396,
@@ -376,7 +376,7 @@
    "q_BH": 0.6476
   },
   {
-   "theme": "Sakral nöromodülasyon",
+   "theme": "Sacral neuromodulation",
    "reference": "P1",
    "ref_n": 385,
    "ref_total": 6514,
@@ -391,7 +391,7 @@
    "q_BH": 0.2024
   },
   {
-   "theme": "Sakral nöromodülasyon",
+   "theme": "Sacral neuromodulation",
    "reference": "2020-2022",
    "ref_n": 113,
    "ref_total": 1396,
@@ -408,7 +408,7 @@
  ],
  "themes_segmented": [
   {
-   "theme": "Beta-3 agonistleri",
+   "theme": "Beta-3 agonists",
    "linear_OR_per_year": 1.102,
    "breakpoint": 2015,
    "OR_before": 1.313,
@@ -424,7 +424,7 @@
    "q_BH_slope_change": 0.0
   },
   {
-   "theme": "Antikolinerjik yük ve biliş",
+   "theme": "Anticholinergic burden and cognition",
    "linear_OR_per_year": 1.045,
    "breakpoint": 2022,
    "OR_before": 1.055,
@@ -440,7 +440,7 @@
    "q_BH_slope_change": 0.4285
   },
   {
-   "theme": "Tibial sinir stimülasyonu",
+   "theme": "Tibial nerve stimulation",
    "linear_OR_per_year": 1.094,
    "breakpoint": 2021,
    "OR_before": 1.135,
@@ -456,7 +456,7 @@
    "q_BH_slope_change": 0.0023
   },
   {
-   "theme": "Onabotulinumtoksin A",
+   "theme": "OnabotulinumtoxinA",
    "linear_OR_per_year": 1.012,
    "breakpoint": 2015,
    "OR_before": 1.032,
@@ -472,7 +472,7 @@
    "q_BH_slope_change": 0.2082
   },
   {
-   "theme": "Sakral nöromodülasyon",
+   "theme": "Sacral neuromodulation",
    "linear_OR_per_year": 1.05,
    "breakpoint": 2020,
    "OR_before": 1.093,
@@ -489,7 +489,7 @@
   }
  ],
  "themes_spline": {
-  "Beta-3 agonistleri": {
+  "Beta-3 agonists": {
    "fit": [
     7.6,
     9.7,
@@ -563,7 +563,7 @@
     153.1
    ]
   },
-  "Antikolinerjik yük ve biliş": {
+  "Anticholinergic burden and cognition": {
    "fit": [
     11.3,
     12.8,
@@ -637,7 +637,7 @@
     45.7
    ]
   },
-  "Tibial sinir stimülasyonu": {
+  "Tibial nerve stimulation": {
    "fit": [
     5.4,
     7.0,
@@ -711,7 +711,7 @@
     81.5
    ]
   },
-  "Onabotulinumtoksin A": {
+  "OnabotulinumtoxinA": {
    "fit": [
     84.9,
     84.3,
@@ -785,7 +785,7 @@
     131.3
    ]
   },
-  "Sakral nöromodülasyon": {
+  "Sacral neuromodulation": {
    "fit": [
     17.1,
     20.6,

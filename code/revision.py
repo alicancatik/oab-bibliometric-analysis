@@ -66,8 +66,8 @@ OUT["drop_2023"]["by_country"] = {c: {int(y): int(((an.Y == y) & (an.CC == c)).s
 
 # ---------------- C. precision ----------------
 S = pd.read_csv("data/derived/screening_consensus.csv")
-A = S[S.katman.str.startswith("A")].copy()
-A["in_set"] = A.UT.isin(set(an.UT)); A["rel"] = A.final == "İlgili"
+A = S[S.stratum.str.startswith("A")].copy()
+A["in_set"] = A.UT.isin(set(an.UT)); A["rel"] = A.final == "relevant"
 meta = an.set_index("UT")
 Ai = A[A.in_set].copy(); Ai["P"] = Ai.UT.map(meta.P)
 def wil(k, n):

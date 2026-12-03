@@ -152,11 +152,11 @@ R["kw_declining"] = dec.head(15)[["kw", "P1", "P2", "P1_per1000", "P2_per1000", 
 norm = lambda s: re.sub(r"\s+", " ", re.sub(r"[-‐–]", " ", str(s or "").lower()))
 txt = an.TI.map(norm) + " | " + an.AB.map(norm) + " | " + an.DE.apply(lambda v: norm(" ".join(lst(v))))
 TH = {
- "Beta-3 agonistleri": r"mirabegron|vibegron|solabegron|beta ?3 adreno|beta ?\(3\)|β3|beta3|beta 3 agonist|beta 3 adrenergic",
- "Antikolinerjik yük ve biliş": None,
- "Tibial sinir stimülasyonu": r"tibial nerve|tibial neuromodulation|\bptns\b|\bttns\b",
- "Onabotulinumtoksin A": r"botulinum|onabotulinum|\bbotox\b",
- "Sakral nöromodülasyon": r"sacral neuromodulation|sacral nerve stimulation|interstim|\bsnm\b",
+ "Beta-3 agonists": r"mirabegron|vibegron|solabegron|beta ?3 adreno|beta ?\(3\)|β3|beta3|beta 3 agonist|beta 3 adrenergic",
+ "Anticholinergic burden and cognition": None,
+ "Tibial nerve stimulation": r"tibial nerve|tibial neuromodulation|\bptns\b|\bttns\b",
+ "OnabotulinumtoxinA": r"botulinum|onabotulinum|\bbotox\b",
+ "Sacral neuromodulation": r"sacral neuromodulation|sacral nerve stimulation|interstim|\bsnm\b",
 }
 ach = txt.str.contains(r"anticholinergic|antimuscarinic")
 cog = txt.str.contains(r"dementia|cognit|anticholinergic burden|anticholinergic load|alzheimer")
@@ -166,10 +166,10 @@ th_rows, th_test = [], []
 for k in TH:
     s = an.groupby("Y")["TH_" + k].agg(["sum", "size"])
     s["per1000"] = s["sum"] / s["size"] * 1000
-    for y, r in s.iterrows(): th_rows.append(dict(tema=k, yil=y, n=int(r["sum"]), toplam=int(r["size"]), per1000=round(r.per1000, 1)))
+    for y, r in s.iterrows(): th_rows.append(dict(theme=k, year=y, n=int(r["sum"]), total=int(r["size"]), per1000=round(r.per1000, 1)))
     a = an[an.P == "P1"]["TH_" + k]; b = an[an.P == "P2"]["TH_" + k]
     chi = chi2_contingency([[a.sum(), len(a) - a.sum()], [b.sum(), len(b) - b.sum()]])
-    th_test.append(dict(tema=k, P1_n=int(a.sum()), P1_per1000=round(a.mean() * 1000, 1), P2_n=int(b.sum()), P2_per1000=round(b.mean() * 1000, 1),
+    th_test.append(dict(theme=k, P1_n=int(a.sum()), P1_per1000=round(a.mean() * 1000, 1), P2_n=int(b.sum()), P2_per1000=round(b.mean() * 1000, 1),
                         RR=round(b.mean() / a.mean(), 2) if a.mean() else None, p=chi[1]))
 pd.DataFrame(th_rows).to_csv("out/tables/themes_by_year.csv", index=False)
 TT = pd.DataFrame(th_test); TT.to_csv("out/tables/themes_period.csv", index=False)

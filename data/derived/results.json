@@ -670,12 +670,12 @@
    "P2_per1000": 55.1
   },
   {
-   "kw": "urodynamics",
+   "kw": "sacral neuromodulation",
    "P2": 55,
    "P2_per1000": 43.3
   },
   {
-   "kw": "sacral neuromodulation",
+   "kw": "urodynamics",
    "P2": 55,
    "P2_per1000": 43.3
   },
@@ -725,12 +725,12 @@
    "P2_per1000": 22.8
   },
   {
-   "kw": "interstitial cystitis/bladder pain syndrome",
+   "kw": "neurogenic bladder",
    "P2": 28,
    "P2_per1000": 22.0
   },
   {
-   "kw": "neurogenic bladder",
+   "kw": "interstitial cystitis/bladder pain syndrome",
    "P2": 28,
    "P2_per1000": 22.0
   }
@@ -961,7 +961,7 @@
    "ratio": 0.354
   },
   {
-   "kw": "pharmacotherapy",
+   "kw": "neurogenic",
    "P1": 35,
    "P2": 3,
    "P1_per1000": 6.4,
@@ -969,7 +969,7 @@
    "ratio": 0.371
   },
   {
-   "kw": "neurogenic",
+   "kw": "pharmacotherapy",
    "P1": 35,
    "P2": 3,
    "P1_per1000": 6.4,
@@ -987,7 +987,7 @@
  ],
  "themes_period": [
   {
-   "tema": "Beta-3 agonistleri",
+   "theme": "Beta-3 agonists",
    "P1_n": 571,
    "P1_per1000": 87.7,
    "P2_n": 196,
@@ -996,7 +996,7 @@
    "p": 2.0718024523723643e-08
   },
   {
-   "tema": "Antikolinerjik yük ve biliş",
+   "theme": "Anticholinergic burden and cognition",
    "P1_n": 139,
    "P1_per1000": 21.3,
    "P2_n": 42,
@@ -1005,7 +1005,7 @@
    "p": 0.08669844394842541
   },
   {
-   "tema": "Tibial sinir stimülasyonu",
+   "theme": "Tibial nerve stimulation",
    "P1_n": 257,
    "P1_per1000": 39.5,
    "P2_n": 88,
@@ -1014,7 +1014,7 @@
    "p": 0.0003287900258621271
   },
   {
-   "tema": "Onabotulinumtoksin A",
+   "theme": "OnabotulinumtoxinA",
    "P1_n": 642,
    "P1_per1000": 98.6,
    "P2_n": 157,
@@ -1023,7 +1023,7 @@
    "p": 0.24433063093866098
   },
   {
-   "tema": "Sakral nöromodülasyon",
+   "theme": "Sacral neuromodulation",
    "P1_n": 385,
    "P1_per1000": 59.1,
    "P2_n": 99,

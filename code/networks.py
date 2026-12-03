@@ -1,8 +1,9 @@
 """Science-mapping analyses: keyword co-occurrence map, country collaboration network,
 Kleinberg burst detection for keywords and cited references, most co-cited references.
 Requires data/analysis_enriched.pkl (from analysis.py).
-Outputs: out/tables/*.csv, out/fig/Sekil5-7*.png, out/vosviewer/*.txt (VOSviewer map/network files)
+Outputs: out/tables/*.csv, out/fig/Figure4-5*.png, out/vosviewer/*.txt (VOSviewer map/network files)
 """
+import random
 import re, json, math
 from collections import Counter
 from itertools import combinations
@@ -58,6 +59,7 @@ def leiden_vos(nodes, co, tot, resolution=1.0, seed=42):
     # layout: Fruchterman-Reingold on association strength, with intra-cluster edges up-weighted so clusters sit together
     cl = [remap[m] for m in memb]
     lw = [math.log1p(x) * (3.0 if cl[a] == cl[b] else 1.0) for (a, b), x in zip(edges, w)]
+    random.seed(seed); ig.set_random_number_generator(random)  # igraph layout uses its own RNG
     lay = g.layout_fruchterman_reingold(weights=lw, niter=3000, seed=np.random.RandomState(seed).rand(len(nodes), 2).tolist())
     pos = {k: tuple(lay[idx[k]]) for k in nodes}
     global LAST_G, LAST_MEMB
@@ -121,18 +123,18 @@ R["keyword_map"] = dict(n_nodes=len(nodes), n_links=len(co), min_occ=15, n_clust
 fig, axes = plt.subplots(1, 2, figsize=(11.5, 6.2))
 FORCE = ("nhanes", "cross-sectional study", "vibegron", "frailty")
 draw_network(axes[0], nodes, occ, pos, G, lambda k: CAT[(clus[k] - 1) % len(CAT)], n_labels=40, force=FORCE)
-axes[0].set_title("A. Kümeler (Leiden)", loc="left", fontsize=9, color=INK)
-CL_TR = {1: "İleri basamak tedaviler, nörojen mesane", 2: "Farmakoterapi (antimuskarinik, β3)", 3: "Temel bilim, İS/MAS, mikrobiyom",
-         4: "Pelvik taban, inkontinans, yaşam kalitesi", 5: "Erkek AÜSS/BPH, metabolik risk", 6: "Noktüri, epidemiyoloji, NHANES",
-         7: "Menopoz ve cinsel işlev"}
+axes[0].set_title("A. Clusters (Leiden)", loc="left", fontsize=9, color=INK)
+CL_TR = {1: "Advanced therapies, neurogenic bladder", 2: "Pharmacotherapy (antimuscarinics, β3)", 3: "Basic science, IC/BPS, microbiome",
+         4: "Pelvic floor, incontinence, quality of life", 5: "Male LUTS/BPH, metabolic risk", 6: "Nocturia, epidemiology, NHANES",
+         7: "Menopause and sexual function"}
 handles = [plt.Line2D([], [], marker="o", ls="", color=CAT[(c - 1) % len(CAT)], label=f"{c}. {CL_TR.get(c, '')}") for c in sorted(set(clus.values()))]
 fig.legend(handles=handles, frameon=False, fontsize=7, loc="lower center", ncol=4, bbox_to_anchor=(0.45, 0.0))
 YMIN, YMAX = math.floor(min(avg_year.values())), math.ceil(max(avg_year.values()))
 norm = mcolors.Normalize(vmin=YMIN, vmax=YMAX); cmap = matplotlib.colormaps["viridis"]
 draw_network(axes[1], nodes, occ, pos, G, lambda k: cmap(norm(avg_year[k])), n_labels=40, force=FORCE)
-axes[1].set_title("B. Ortalama yayın yılı", loc="left", fontsize=9, color=INK)
-cb = fig.colorbar(cm.ScalarMappable(norm=norm, cmap=cmap), ax=axes[1], fraction=0.035, pad=0.01); cb.set_label("Ortalama yayın yılı", fontsize=7); cb.ax.tick_params(labelsize=7)
-fig.tight_layout(rect=(0, 0.07, 1, 1)); fig.savefig("out/fig/Sekil5_anahtar_kelime_agi.png", dpi=300); plt.close()
+axes[1].set_title("B. Average publication year", loc="left", fontsize=9, color=INK)
+cb = fig.colorbar(cm.ScalarMappable(norm=norm, cmap=cmap), ax=axes[1], fraction=0.035, pad=0.01); cb.set_label("Average publication year", fontsize=7); cb.ax.tick_params(labelsize=7)
+fig.tight_layout(rect=(0, 0.07, 1, 1)); fig.savefig("out/fig/Figure4_keyword_network.png", dpi=300); plt.close()
 
 # ---------------- 2. country collaboration ----------------
 csets = [s for s in an.CALL]
@@ -234,23 +236,18 @@ def burst_panel(ax, df, labelcol, title):
     for s in ["top", "right", "left"]: ax.spines[s].set_visible(False)
     ax.tick_params(axis="y", length=0); ax.set_title(title, loc="left", fontsize=9, color=INK)
 fig, axes = plt.subplots(1, 2, figsize=(11.5, 5.4), gridspec_kw=dict(width_ratios=[1, 1.15]))
-burst_panel(axes[0], KB, "keyword", "A. Anahtar kelimeler")
-burst_panel(axes[1], RB, "reference", "B. Atıf yapılan kaynaklar")
-fig.text(0.99, 0.01, "Kırmızı: patlama dönemi · sağdaki sayı: patlama gücü (Kleinberg)", ha="right", fontsize=7, color=MUTED)
-fig.tight_layout(rect=(0, 0.03, 1, 1)); fig.savefig("out/fig/Sekil7_patlama.png", dpi=300); plt.close()
+burst_panel(axes[0], KB, "keyword", "A. Keywords")
+burst_panel(axes[1], RB, "reference", "B. Cited references")
+fig.text(0.99, 0.01, "Red: burst period · number on the right: burst strength (Kleinberg)", ha="right", fontsize=7, color=MUTED)
+fig.tight_layout(rect=(0, 0.03, 1, 1)); fig.savefig("out/fig/Figure5_bursts.png", dpi=300); plt.close()
 
 # ---------------- country network figure ----------------
-TR = {"USA": "ABD", "Japan": "Japonya", "UK": "Birleşik Krallık", "China": "Çin", "South Korea": "Güney Kore", "Taiwan": "Tayvan",
-      "Italy": "İtalya", "Canada": "Kanada", "Netherlands": "Hollanda", "Germany": "Almanya", "France": "Fransa", "Brazil": "Brezilya",
-      "Australia": "Avustralya", "Poland": "Polonya", "Spain": "İspanya", "Belgium": "Belçika", "Sweden": "İsveç", "Switzerland": "İsviçre",
-      "Denmark": "Danimarka", "Austria": "Avusturya", "Norway": "Norveç", "Finland": "Finlandiya", "Greece": "Yunanistan", "Israel": "İsrail",
-      "India": "Hindistan", "Iran": "İran", "Egypt": "Mısır", "Portugal": "Portekiz", "Ireland": "İrlanda", "Singapore": "Singapur",
-      "Saudi Arabia": "Suudi Arabistan", "Thailand": "Tayland", "Mexico": "Meksika", "Chile": "Şili", "Hong Kong": "Hong Kong", "Czech Republic": "Çekya", "Russia": "Rusya", "New Zealand": "Yeni Zelanda"}
+TR = {}  # English country names kept as in WoS
 CGr = nx.relabel_nodes(CG, lambda k: TR.get(k, k)); cpos2 = {TR.get(k, k): v for k, v in cpos.items()}
 cn2 = [TR.get(k, k) for k in cn]; cocc2 = {TR.get(k, k): v for k, v in cocc.items()}; cclus2 = {TR.get(k, k): v for k, v in cclus.items()}
 fig, ax = plt.subplots(figsize=(7.2, 5.6))
 draw_network(ax, cn2, cocc2, cpos2, CGr, lambda k: CAT[(cclus2[k] - 1) % len(CAT)], n_labels=len(cn2), edge_top=250, size_k=1.2)
-fig.tight_layout(); fig.savefig("out/fig/Sekil6_ulke_isbirligi.png", dpi=300); plt.close()
+fig.tight_layout(); fig.savefig("out/fig/Extra_country_collaboration.png", dpi=300); plt.close()
 
 R["avg_year_range"] = [min(avg_year.values()), max(avg_year.values())]
 json.dump(R, open("data/network_results.json", "w"), indent=1, ensure_ascii=False, default=str)

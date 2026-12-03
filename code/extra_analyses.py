@@ -8,7 +8,7 @@ rows = []
 for c in [c for c in an.columns if c.startswith("TH_")]:
     a = an[an.Y.between(2020, 2022)][c]; b = an[an.Y >= 2023][c]
     p = chi2_contingency([[a.sum(), len(a) - a.sum()], [b.sum(), len(b) - b.sum()]])[1]
-    rows.append(dict(tema=c[3:], n_2020_22=int(a.sum()), per1000_2020_22=round(a.mean() * 1000, 1), n_P2=int(b.sum()),
+    rows.append(dict(theme=c[3:], n_2020_22=int(a.sum()), per1000_2020_22=round(a.mean() * 1000, 1), n_P2=int(b.sum()),
                      per1000_P2=round(b.mean() * 1000, 1), RR=round(b.mean() / a.mean(), 2), p=round(p, 3)))
 pd.DataFrame(rows).to_csv("out/tables/themes_sensitivity_2020_22.csv", index=False)
 txt = (an.TI.fillna("") + " " + an.AB.fillna("")).str.lower()
