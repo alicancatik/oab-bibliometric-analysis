@@ -28,7 +28,7 @@ Raw Web of Science records are not redistributed under the Clarivate licence. Th
 code/
   parse_wos.py          Parses WoS plain-text exports into a table
   build_analysis_set.py Builds the 7,952-record analysis set and the flow counts
-  thesaurus.py          Author keyword thesaurus (Supplementary Table S1)
+  thesaurus.py          Author keyword thesaurus (Supplementary Table S2)
   analysis.py           Annual output, countries, journals, citations, keywords, clinical themes
   sensitivity_fdr.py    Keyword tests with Benjamini–Hochberg correction
   extra_analyses.py     2020–2022 comparison, NHANES, annual country means, review types
